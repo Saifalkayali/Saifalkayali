@@ -1,14 +1,12 @@
 ![Saif Al-Kayali — Senior Software Engineer | Cloud and AI Infrastructure. Cloud infrastructure, secure delivery, reliable platforms.](assets/profile-v2/banner.svg)
 
-[Website](https://saifalkayali.com) · [LinkedIn](https://www.linkedin.com/in/saif-alkayali) · [Resume](https://drive.google.com/drive/folders/1pmyJsERc_RFoA6JundomnmYL2k8fn1UF) · [Public repositories](https://github.com/Saifalkayali?tab=repositories)
+[Website](https://saifalkayali.com) · [LinkedIn](https://www.linkedin.com/in/saif-alkayali) · [Résumé](https://drive.google.com/file/d/1pz2hAcmEfLFaKtGePNPlwlJ4j8ScaHnO/view) · [Public repositories](https://github.com/Saifalkayali?tab=repositories)
 
-## Senior Software Engineer | Cloud and AI Infrastructure
+## Senior Software Engineer | Google Cloud Platform Engineering
 
 Based in Minneapolis–St. Paul.
 
-I build cloud infrastructure and delivery platforms that help engineering teams ship securely and operate reliably. My strongest cloud platform is Google Cloud, with earlier AWS infrastructure and SRE experience and cross-cloud work involving Azure and SaaS integrations.
-
-Alongside hands-on engineering, I provide technical leadership through architecture decisions, delivery standards, peer review, mentoring, and developer enablement.
+I build Google Cloud foundations with Terraform and GitHub Actions so application teams can provision infrastructure and review production changes using repeatable workflows. I lead hands-on through design reviews, release readiness, and mentoring. Earlier work includes AWS infrastructure, SRE, and cross-cloud integrations.
 
 ### Core platforms & delivery
 
@@ -30,16 +28,8 @@ Alongside hands-on engineering, I provide technical leadership through architect
 - **Enterprise integrations:** Connecting cloud services and enterprise platforms with attention to access, delivery, and operational support.
 - **Developer enablement:** Reusable workflows, rules-based intake automation, clear ownership, and documentation that help engineers work independently while preserving human review.
 
-My AI-related work focuses on infrastructure supporting AI-enabled applications and governed engineering workflows, with clear boundaries for automation and human oversight.
+I built deterministic issue-intake automation that preserves authoritative fields and routes exceptions to engineers. I also implemented and demonstrated a separate read-only engineering triage pilot using Gemini on Google Cloud (Vertex AI), with keyless access, automated tests, and human review. The pilot is pending further evaluation.
 
-## Project walkthroughs
+## Portfolio
 
-Explore my [portfolio website](https://saifalkayali.com) for project walkthroughs.
-
-**Personal learning & demonstration projects.** These illustrate specific infrastructure patterns, not production-ready platforms or employer implementations. Some source repositories are private; a public walkthrough does not grant repository access.
-
----
-
-**Build with clarity. Deliver with care.**
-
-[Website](https://saifalkayali.com) · [LinkedIn](https://www.linkedin.com/in/saif-alkayali) · [Resume](https://drive.google.com/drive/folders/1pmyJsERc_RFoA6JundomnmYL2k8fn1UF) · [Public repositories](https://github.com/Saifalkayali?tab=repositories)
+My [portfolio](https://saifalkayali.com/) includes public-safe examples of how I think about release evidence, deployment verification, and platform architecture. The demonstrations use synthetic examples.
